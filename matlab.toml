@@ -1,0 +1,42 @@
+name = "Data Handle Toolbox"
+
+[folders]
+path = [
+    "test",
+    "toolbox",
+]
+test = [
+    "test/+test",
+]
+
+[project.labels."Toolbox - Toolbox1"]
+"App Gallery File" = [
+]
+"Toolbox Image File" = [
+]
+"Getting Started Guide" = [
+    "toolbox/doc/GettingStarted.mlx",
+]
+
+[[package]]
+supported-platforms = [
+    "windows",
+    "linux",
+    "macos",
+    "matlabonline"
+]
+release-compatibility = ">=24.2.*"
+use-license-bsd = false
+output-folder = "release"
+output-file-name = "matlab-data-handles.mltbx"
+provider.organization = "Sapienza University"
+provider.name = "Gaspare Galati"
+provider.email = "gaspare.galati@uniroma1.it"
+name = "DataHandleToolbox"
+description = "Pass-by-reference semantics for numeric arrays in MATLAB"
+display-name = "Data Handle Toolbox"
+summary = ""
+package-root = "toolbox"
+version = "0.1.0"
+getting-started-file = "toolbox/doc/GettingStarted.mlx"
+id = "36f44534-02ab-477d-ad4f-8574f8d21aa3"
