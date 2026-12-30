@@ -161,7 +161,7 @@ classdef (Abstract) data < handle & matlab.mixin.indexing.RedefinesParen & matla
 			%   See also LENGTH, NDIMS, NUMEL.
 
 			d = this.dim;
-			nout = min(nargout,1);
+			nout = max(nargout,1);
 			if nargin > 1
 				if ndim <= length(d)
 					d = d(ndim);
@@ -324,7 +324,7 @@ classdef (Abstract) data < handle & matlab.mixin.indexing.RedefinesParen & matla
 					ind = repmat(1:matrixSize(i), numRepeats(i), 1)';
 					subs{i} = ind(:)';
 				end
-				that = data.view.DataSliceView(this, subs{:});
+				that = data.view.DataSliceView(this, subs);
 			end
 		end
 

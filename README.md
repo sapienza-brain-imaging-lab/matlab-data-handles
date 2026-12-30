@@ -182,8 +182,8 @@ result = mavg(1:10, :);  % Gets average of rows 1:5, 2:6, ..., 10:14
 ```
 
 ## Requirements
-- MATLAB R2023b or later
-- Creating a data handle from a file or stream requires the Streams require the [Streaming I/O Toolbox](https://github.com/sapienza-brain-imaging-lab/matlab-streams).
+- MATLAB R2024b or later
+- Creating a data handle from a file or stream requires the [Streaming I/O Toolbox](https://github.com/sapienza-brain-imaging-lab/matlab-streams).
 
 
 ## Documentation
