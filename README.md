@@ -42,7 +42,7 @@ The toolkit provides several built-in data sources, each serving different use c
 - **Cache** (`data.cache`): Lazy-loading for large datasets
 ```matlab
   % Create cache that loads data on demand
-  A = data.cache(@() load('large_matrix.mat', 'data'), [10000 10000]);
+  A = data.cache(@(~) load('large_matrix.mat', 'data').data, [10000 10000]);
   
   % Data are loaded on demand when first accessed
   subset = A(1:100, 1:100);
