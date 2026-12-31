@@ -18,6 +18,9 @@ test = [
     "toolbox/doc/GettingStarted.mlx",
 ]
 
+[dependencies]
+StreamingIOToolbox = { version = ">=0.2.2", id = "7fd5aac4-acef-4d32-b990-3ee8fe34a3a4" }
+
 [[package]]
 supported-platforms = [
     "windows",
